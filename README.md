@@ -1,2 +1,4 @@
-# csv-data-quality-lab
-Privacy-first CSV profiling and data cleaning tool with column statistics, missing values, duplicate detection and export.
+# DataLoom – CSV Data Quality Lab
+A browser-based private CSV profiler: parse quoted CSV fields, measure missing cells and duplicates, inspect column completeness, trim whitespace, remove duplicate or incomplete rows, and export with basic spreadsheet formula-injection protection.
+
+Run `python3 -m http.server 8000`. Test `node --test data.test.mjs`. No dependencies. Files are read on the user's device; nothing is sent to a server. Input limited to 5 MB; supports comma-separated data with unique nonblank headers, not Excel workbooks or other delimiters.
